@@ -13,7 +13,7 @@ function clickedSubm() {
         document.getElementById("undTitle").textContent = "Welkom op de site";
     }
     else if (times === 2) {
-        window.location.href = "calc/ulator"
+        window.location.href = "calc/"
     }
 }
     
