@@ -1,5 +1,5 @@
 let username;
-let times = 1;
+let times = 0;
 const title = document.getElementById("title");
 const submBtn = document.getElementById("mySubmit");
 function clickedSubm() {
